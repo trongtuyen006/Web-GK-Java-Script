@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUIT-NOW</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+<!-- Thanh điều hướng -->
+<div class="container mt-3">
+  <div class="d-flex justify-content-between align-items-center">
+    <div class="fw-bold">SUIT-NOW</div>
+    <div class="d-flex gap-4">
+      <div class="nav-item">Home</div>
+      <div class="nav-item">Trending</div>
+      <div class="nav-item">Category</div>
+      <div class="nav-item">About Us</div>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <img src="./Group 3.svg" alt="Icon">
+      <div id="loginBtn" class="nav-item">Login</div>
+      <button id="signupBtn" class="btn btn-outline-dark btn-sm px-3">Sign Up</button>
+    </div>
+  </div>
+</div>
+
+<!-- Khung Login -->
+<div class="login-box" id="loginBox" style="display: none;">
+  <h4>Login</h4>
+  <input type="text" id="loginEmail" placeholder="Email" class="form-control mb-1">
+  <small id="loginEmailError" class="text-danger d-block mb-2" style="display: none;"></small>
+
+  <input type="password" id="loginPassword" placeholder="Password" class="form-control mb-1">
+  <small id="loginPasswordError" class="text-danger d-block mb-3" style="display: none;"></small>
+
+  <button class="btn btn-dark w-100 mb-2" id="loginSubmit">Login</button>
+  <button class="btn btn-outline-secondary w-100" onclick="closeLoginBox()">Close</button>
+</div>
+
+<!-- Khung Sign Up -->
+<div class="signup-box" id="signupBox" style="display: none;">
+  <h4>Sign Up</h4>
+  <input type="text" id="signupEmail" placeholder="Email" class="form-control mb-1">
+  <small id="signupEmailError" class="text-danger d-block mb-2" style="display: none;"></small>
+
+  <input type="password" id="signupPassword" placeholder="Password" class="form-control mb-1">
+  <small id="signupPasswordError" class="text-danger d-block mb-3" style="display: none;"></small>
+
+  <button class="btn btn-primary w-100 mb-2" id="signupSubmit">Sign Up</button>
+  <button class="btn btn-outline-secondary w-100" onclick="closeSignupBox()">Close</button>
+</div>
+
+
+      <!-- Ảnh trái phải và chữ tiêu đề -->
+      <div class="container text-center">
+        <div class="hero-section">
+          <div class="side-items d-flex flex-column align-items-center">
+            <img src="./tuixachthia.svg" alt="Phụ kiện 1" style="width: 200px;">
+          </div>
+
+          <div class="center-content">
+            <h1>FOCUS ON YOURSELF</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam
+              sem.
+            </p>
+            <div class="d-flex justify-content-center align-items-center gap-3">
+              <button id="nutshopnow" type="button" class="btn btn-outline-dark btn-sm px-4" style="height: 50px;">Shop
+                Now</button>
+              <img src="./Group 14.svg" alt="Play Icon" style="width: 40px;">
+            </div>
+          </div>
+
+          <div class="d-flex flex-column align-items-center">
+            <img src="./Giay.svg" alt="Giày">
+            <img src="./ao somi.svg" alt="Áo sơ mi" style="margin-left:-300px;margin-top:-50px">
+          </div>
+        </div>
+        <div class="carousel-container">
+          <div class="carousel-slide">
+            <img src="./nguoingoi.svg" alt="Ảnh 1">
+          </div>
+          <div class="carousel-slide">
+            <img src="./Rectangle356.svg" alt="Ảnh 2">
+          </div>
+          <div class="carousel-slide">
+            <img src="./nguoiaovang.svg" alt="Ảnh 3">
+          </div>
+          <div class="carousel-slide">
+            <img src="./dungbentrai.svg" alt="Ảnh 4">
+          </div>
+          <div class="carousel-slide">
+            <img src="./ngoibenphai.svg" alt="Ảnh 5">
+          </div>
+
+          <button class="nav-btn prev-btn">&lt;</button>
+          <button class="nav-btn next-btn">&gt;</button>
+        </div>
+        <h2 style="margin-top: 50px;">Promo this Month</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis <br> ultrices sollicitudin aliquam
+          sem
+          . Scelerisque duis ultrices sollicitudin </p>
+        <!--slide 2 trích API-->
+        <div id="gallery"></div>
+
+        <button id="viewall" class="btn btn-outline-dark btn-sm px-3" style="margin-top: 50px;">View All</button>
+
+        <h3 class="chugiua">Trending Outfit of The week</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis <br> ultrices sollicitudin aliquam
+          sem
+          . Scelerisque duis ultrices sollicitudin </p>
+
+        <div class="row" id="khungslide3">
+          <div class="col-4">
+            <img src="./Rectangle 366.svg" alt="" class="anhkhung3">
+          </div>
+          <div class="col-4">
+            <img src="./Rectangle 367.svg" alt="" class="anhkhung3">
+          </div>
+          <div class="col-4">
+            <img src="./Rectangle 368.svg" alt="" class="anhkhung3">
+          </div>
+        </div>
+        <button id="chuyendenslide3" class="btn btn-outline-dark btn-sm px-3"
+          style="margin-top: 50px;font-size: 1rem; padding: 10px;">See More
+          Trending</button>
+        <h3 class="Category">Category Fashion</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis <br> ultrices sollicitudin aliquam
+          sem
+          . Scelerisque duis ultrices sollicitudin </p>
+        <!--SLIDE 4-->
+        <div class="row g-2" id="slidedanhmuc">
+
+          <!-- CỘT TRÁI -->
+          <div class="col-6">
+            <!-- Ảnh lớn -->
+            <div class="mb-2">
+              <img src="./Rectangle 373.svg" class="anhkhung4" id="anhlontra">
+              <span class="chu-view-all">View All</span>
+            </div>
+
+            <!-- 2 ảnh nhỏ dưới -->
+            <div class="row g-2">
+              <div class="col-6">
+                <img src="./Rectangle 380.svg" class="anhkhung4" alt="">
+              </div>
+              <div class="col-6">
+                <img src="./Rectangle 381.svg" class="anhkhung4" alt="">
+              </div>
+            </div>
+          </div>
+
+          <!-- CỘT PHẢI -->
+          <div class="col-6">
+            <div class="row g-2">
+
+              <div class="col-6">
+                <img src="./Rectangle 374.svg" class="anhkhung4" alt="">
+              </div>
+              <div class="col-6">
+                <img src="./Rectangle 375.svg" class="anhkhung4" alt="">
+              </div>
+
+              <div class="col-6">
+                <img src="./Rectangle 376.svg" class="anhkhung4" alt="">
+              </div>
+              <div class="col-6">
+                <img src="./Rectangle 377.svg" class="anhkhung4" alt="">
+              </div>
+
+              <div class="col-6">
+                <img src="./Rectangle 378.svg" class="anhkhung4" alt="">
+              </div>
+              <div class="col-6">
+                <img src="./Rectangle 379.svg" class="anhkhung4" alt="">
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="modal fade" id="khungXemAnh" tabindex="-1">
+          <div class="modal-dialog modal-dialog-centered modal-fullscreen">
+            <div class="modal-content bg-black border-0">
+              <div class="modal-body p-0 text-center">
+                <img id="anhPhongTo" class="w-100 h-100" style="object-fit: contain;">
+              </div>
+              <button type="button" class="btn btn-light position-absolute top-0 end-0 m-3" data-bs-dismiss="modal">
+                Đóng
+              </button>
+            </div>
+          </div>
+        </div>
+        <button id="nutMoreCategories" class="btn btn-outline-dark btn-sm px-3"
+          style="margin-top: 50px;font-size: 1rem; padding: 10px;">More Categories </button>
+        <div class="row">
+          <div class="col-4">
+            <img src="./Mask group.svg" alt="" class="anhlogo">
+          </div>
+          <div class="col-4"><img src="./Mask group (1).svg" alt="" class="anhlogo">
+          </div>
+          <div class="col-4">
+            <img src="./Mask group (2).svg" alt="" class="anhlogo">
+          </div>
+        </div>
+        <!-- phần Email -->
+        <div class="dienemail">
+          <div class="container my-5 d-flex justify-content-center">
+            <div class="d-flex bg-custom-dark text-white rounded overflow-hidden"
+              style="max-width: 1000px; height: 360px;">
+              <!-- Ảnh bên trái -->
+              <div class="p-0" style="flex: 1;">
+                <img src="./Rectangle 384.svg" alt="Clothing Promo" class="img-fluid h-100 w-100 object-fit-cover">
+              </div>
+
+              <!-- Nội dung bên phải -->
+              <div class="d-flex flex-column justify-content-center px-5 py-4" style="flex: 1;">
+                <p class="fw-bold fs-4 mb-2 text-start">
+                  Get More Discount<br>
+                  up to 40%
+                </p>
+                <p class="mb-4 text-start">Join our mailing list to receive exclusive offers and updates.</p>
+                <form id="formEmail" class="d-flex flex-column">
+                  <div class="d-flex">
+                    <input type="text" id="emailInput" class="form-control me-2" placeholder="Enter your email address">
+                    <button type="submit" class="btn btn-light">
+                      <img src="./send.png" alt="Gửi" class="send">
+                    </button>
+                  </div>
+                  <small id="emailError" class="text-danger mt-1" style="display: none;"></small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="successPopup" class="popup-overlay">
+          <div class="popup-box">
+            <span class="popup-icon">
+              <img src="./check.png" alt="" class="iconthanhcong">
+            </span>
+            <h4 class="popup-title">Your email has been sent successfully!</h4>
+            <button onclick="dongThongBao()" class="btn btn-primary mt-3">OK</button>
+          </div>
+        </div>
+        <footer>
+          <div class="footer-container">
+            <div class="footer-column">
+              <h3>SUIT-NOW</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam
+                sem
+                . Scelerisque duis ultrices sollicitudin </p>
+              <p>Follow us:</p>
+              <div class="anhfbig">
+                <img src="./facebook.png" alt="Facebook">
+                <img src="./instagram.png" alt="Instagram">
+                <img src="./twitter.png" alt="Twitter">
+                <img src="./pinterest.png" alt="Pinterest">
+              </div>
+            </div>
+
+            <div class="footer-column products">
+              <h4 class="poter">Products</h4>
+              <p>Support Suite</p>
+              <p>Sales Suite</p>
+              <p>Support</p>
+              <p>Guide</p>
+            </div>
+
+            <div class="footer-column">
+              <h4>Features</h4>
+              <p>Ticketing System</p>
+              <p>Knowledge Base</p>
+              <p>Community Forums</p>
+              <p>Help Desk</p>
+            </div>
+
+            <div class="footer-column">
+              <h4>Resources</h4>
+              <p>Product Support</p>
+              <p>Request Demo</p>
+              <p>Library</p>
+              <p>Developer Blog</p>
+            </div>
+
+            <div class="footer-column">
+              <h4>Company</h4>
+              <p>About Us</p>
+              <p>Careers</p>
+              <p>Trending</p>
+              <p>Collections</p>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <small>© SUIT-NOW 2025 - All rights reserved</small>
+          </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="./Main.js"></script>
+</body>
+
+</html>
